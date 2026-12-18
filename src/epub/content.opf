@@ -33,46 +33,117 @@
 		<dc:subject id="subject-1">Science fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">Unknown</meta>
-		<meta property="schema:genre">TAG</meta>
+		<dc:subject id="subject-2">War stories</dc:subject>
+		<meta property="authority" refines="#subject-2">LCSH</meta>
+		<meta property="term" refines="#subject-2">Unknown</meta>
+		<dc:subject id="subject-3">Martians--Fiction</dc:subject>
+		<meta property="authority" refines="#subject-3">LCSH</meta>
+		<meta property="term" refines="#subject-3">Unknown</meta>
+		<dc:subject id="subject-4">Space ships--Fiction</dc:subject>
+		<meta property="authority" refines="#subject-4">LCSH</meta>
+		<meta property="term" refines="#subject-4">Unknown</meta>
+		<dc:subject id="subject-5">Human-alien encounters--Fiction</dc:subject>
+		<meta property="authority" refines="#subject-5">LCSH</meta>
+		<meta property="term" refines="#subject-5">Unknown</meta>
+		<dc:subject id="subject-6">Weapons--Fiction</dc:subject>
+		<meta property="authority" refines="#subject-6">LCSH</meta>
+		<meta property="term" refines="#subject-6">Unknown</meta>
+		<dc:subject id="subject-7">Earth (Planet)--Fiction</dc:subject>
+		<meta property="authority" refines="#subject-7">LCSH</meta>
+		<meta property="term" refines="#subject-7">Unknown</meta>
+		<dc:subject id="subject-8">Artificial intelligence--Fiction</dc:subject>
+		<meta property="authority" refines="#subject-8">LCSH</meta>
+		<meta property="term" refines="#subject-8">Unknown</meta>
+		<dc:subject id="subject-9">Space colonies--Fiction</dc:subject>
+		<meta property="authority" refines="#subject-9">LCSH</meta>
+		<meta property="term" refines="#subject-9">Unknown</meta>
+		<dc:subject id="subject-10">Interstellar travel--Fiction</dc:subject>
+		<meta property="authority" refines="#subject-10">LCSH</meta>
+		<meta property="term" refines="#subject-10">Unknown</meta>
+		<dc:subject id="subject-11">Adventure stories</dc:subject>
+		<meta property="authority" refines="#subject-11">LCSH</meta>
+		<meta property="term" refines="#subject-11">Unknown</meta>
+		<dc:subject id="subject-12">Asteroids--Fiction</dc:subject>
+		<meta property="authority" refines="#subject-12">LCSH</meta>
+		<meta property="term" refines="#subject-12">Unknown</meta>
+		<dc:subject id="subject-13">Experiments--Fiction</dc:subject>
+		<meta property="authority" refines="#subject-13">LCSH</meta>
+		<meta property="term" refines="#subject-13">Unknown</meta>
+		<dc:subject id="subject-14">Short stories</dc:subject>
+		<meta property="authority" refines="#subject-14">LCSH</meta>
+		<meta property="term" refines="#subject-14">Unknown</meta>
+		<dc:subject id="subject-15">Space pirates--Fiction</dc:subject>
+		<meta property="authority" refines="#subject-15">LCSH</meta>
+		<meta property="term" refines="#subject-15">Unknown</meta>
+		<dc:subject id="subject-16">Inventions--Fiction</dc:subject>
+		<meta property="authority" refines="#subject-16">LCSH</meta>
+		<meta property="term" refines="#subject-16">Unknown</meta>
+		<dc:subject id="subject-17">Physicists--Fiction</dc:subject>
+		<meta property="authority" refines="#subject-17">LCSH</meta>
+		<meta property="term" refines="#subject-17">Unknown</meta>
+		<meta property="schema:genre">Science Fiction</meta>
+		<meta property="schema:genre">Shorts</meta>
+		<meta property="schema:additionalType">http://schema.org/Collection</meta>
 		<meta property="schema:abstract">ABSTRACT</meta>
 		<dc:description>
 			DESCRIPTION
 		</dc:description>
 		<dc:language>en-US</dc:language>
+		<!-- When the Atoms Failed (1930-01) -->
+		<dc:source>https://www.gutenberg.org/ebooks/73680</dc:source>
+		<dc:source>https://archive.org/details/Amazing_Stories_v04n10_1930-01_sas/page/n32</dc:source>
+		<!-- The Metal Horde (1930-04) -->
+		<dc:source>https://www.gutenberg.org/ebooks/73679</dc:source>
+		<dc:source>https://archive.org/details/Amazing_Stories_v05n01_1930-04_049/page/n5</dc:source>
+		<!-- The Voice of the Void (1930-07) -->
+		<dc:source>https://www.gutenberg.org/ebooks/73952</dc:source>
+		<dc:source>https://archive.org/details/Amazing_Stories_Quarterly_v03n03_1930-Summer_Missing_ifc/page/391</dc:source>
+		<!-- The Electronic Siege (1932-04) -->
+		<dc:source>https://www.gutenberg.org/ebooks/79501</dc:source>
+		<dc:source>https://archive.org/details/wonder-stories-v-04n-01-1932-06/Wonder%20Stories%20v03n11%20(1932-04)/page/1246</dc:source>
+		<!-- The Last Evolution (1932-08) -->
+		<dc:source>https://www.gutenberg.org/ebooks/27462</dc:source>
+		<dc:source>https://archive.org/details/Amazing_Stories_v07n05_1932-08_Missing_ibcbc_cape1736/page/n31</dc:source>
+		<!-- Space Rays (1932-12) -->
+		<dc:source>https://www.gutenberg.org/ebooks/79635</dc:source>
+		<dc:source>https://archive.org/details/Wonder_Stories_v04n07_1932-12/page/n42</dc:source>
+		<!-- Beyond the End of Space (1933-04) -->
+		<dc:source>https://www.gutenberg.org/ebooks/79597</dc:source>
+		<dc:source>https://archive.org/details/Amazing_Stories_v07n12_1933-03/page/n41</dc:source>
+		<dc:source>https://archive.org/details/Amazing_Stories_v08n01_1933-04_Missing_1-2/page/n27</dc:source>
+		<!-- The Ultimate Weapon (1936) -->
 		<dc:source>https://www.gutenberg.org/ebooks/23790</dc:source>
-		<dc:source>PAGE_SCANS_URL</dc:source>
+		<dc:source>https://archive.org/details/ultimateweapon0000john</dc:source>
 		<meta property="schema:wordCount">WORD_COUNT</meta>
 		<meta property="schema:educationalLevel">READING_EASE</meta>
-		<link href="EBOOK_WIKI_URL" rel="schema:sameAs"/>
 		<meta id="vcs-repository" property="schema:workExample">schema:workExample</meta>
 		<meta property="rdf:type" refines="#vcs-repository">http://schema.org/SoftwareSourceCode</meta>
 		<link href="https://github.com/standardebooks/john-w-campbell_short-fiction" refines="#vcs-repository" rel="schema:codeRepository"/>
 		<dc:creator id="author">John W. Campbell</dc:creator>
 		<meta property="file-as" refines="#author">Campbell, John W.</meta>
-		<meta property="schema:alternateName" refines="#author">CONTRIBUTOR_FULL_NAME</meta>
+		<meta property="schema:alternateName" refines="#author">John Wood Campbell Jr.</meta>
 		<link href="https://en.wikipedia.org/wiki/John_W._Campbell" refines="#author" rel="schema:sameAs"/>
 		<link href="https://id.loc.gov/authorities/names/n81063251.html" refines="#author" rel="schema:sameAs"/>
+		<meta property="role" refines="#author" scheme="marc:relators">ann</meta>
 		<meta property="role" refines="#author" scheme="marc:relators">aut</meta>
 		<dc:contributor id="artist">COVER_ARTIST_NAME</dc:contributor>
 		<meta property="file-as" refines="#artist">COVER_ARTIST_SORT</meta>
 		<link href="COVER_ARTIST_WIKI_URL" refines="#artist" rel="schema:sameAs"/>
 		<link href="COVER_ARTIST_NACOAF_URI" refines="#artist" rel="schema:sameAs"/>
 		<meta property="role" refines="#artist" scheme="marc:relators">art</meta>
-		<dc:contributor id="transcriber-1">TRANSCRIBER_1_NAME</dc:contributor>
-		<meta property="file-as" refines="#transcriber-1">TRANSCRIBER_1_SORT</meta>
-		<link href="TRANSCRIBER_1_URL" refines="#transcriber-1" rel="schema:url"/>
+		<dc:contributor id="transcriber-1">Greg Weeks</dc:contributor>
+		<meta property="file-as" refines="#transcriber-1">Weeks, Greg</meta>
 		<meta property="role" refines="#transcriber-1" scheme="marc:relators">trc</meta>
-		<dc:contributor id="transcriber-2">TRANSCRIBER_2_NAME</dc:contributor>
-		<meta property="file-as" refines="#transcriber-2">TRANSCRIBER_2_SORT</meta>
-		<link href="TRANSCRIBER_2_URL" refines="#transcriber-2" rel="schema:url"/>
+		<dc:contributor id="transcriber-2">Mary Meehan</dc:contributor>
+		<meta property="file-as" refines="#transcriber-2">Meehan, Mary</meta>
 		<meta property="role" refines="#transcriber-2" scheme="marc:relators">trc</meta>
 		<dc:contributor id="transcriber-3">Distributed Proofreaders</dc:contributor>
 		<meta property="file-as" refines="#transcriber-3">Distributed Proofreaders</meta>
 		<link href="https://www.pgdp.net/" refines="#transcriber-3" rel="schema:url"/>
 		<meta property="role" refines="#transcriber-3" scheme="marc:relators">trc</meta>
-		<dc:contributor id="producer-1">PRODUCER_NAME</dc:contributor>
-		<meta property="file-as" refines="#producer-1">PRODUCER_SORT</meta>
-		<link href="PRODUCER_URL" refines="#producer-1" rel="schema:url"/>
+		<dc:contributor id="producer-1">Hendrik Kaiber</dc:contributor>
+		<meta property="file-as" refines="#producer-1">Kaiber, Hendrik</meta>
+		<meta property="schema:alternateName" refines="#producer-1">Hendrik de Wetterle Bonow Kaiber</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">bkp</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">blw</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">cov</meta>
